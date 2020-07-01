@@ -1,6 +1,6 @@
 # Wiki 목록
 
-* **Code Convension**
+* **Code Convention**
 
 * **프로젝트 구조**
 
