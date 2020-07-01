@@ -1,4 +1,4 @@
-# OUNCE Android wiki
+# 😺OUNCE Android wiki
 
 * [**Code Convention**](https://github.com/We-are-Ounce/OUNCE_Android/wiki/Code-Convention)
 
